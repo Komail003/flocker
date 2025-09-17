@@ -1,0 +1,22 @@
+{
+  "name": "flocker",
+  "version": "1.0.3",
+  "main": "main.js",
+  "author": "Syed Komail Abbas",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.meptics.flocker",
+    "productName": "Flocker",
+    "win": {
+      "target": "nsis",
+      "icon": "lock.ico"
+    }
+  },
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "^26.0.12"
+  }
+}

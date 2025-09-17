@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\Directory\shell\FlockerLock]
+@="Lock with Flocker"
+"Icon"="C:\\Users\\user\\AppData\\Local\\Programs\\flocker\\Flocker.exe,0"
+
+[HKEY_CLASSES_ROOT\Directory\shell\FlockerLock\command]
+@="\"C:\\Users\\user\\AppData\\Local\\Programs\\flocker\\Flocker.exe\" -lock \"%1\""
+
+[HKEY_CLASSES_ROOT\Directory\shell\FlockerUnlock]
+@="Unlock with Flocker"
+"Icon"="C:\\Users\\user\\AppData\\Local\\Programs\\flocker\\Flocker.exe,0"
+
+[HKEY_CLASSES_ROOT\Directory\shell\FlockerUnlock\command]
+@="\"C:\\Users\\user\\AppData\\Local\\Programs\\flocker\\Flocker.exe\" -unlock \"%1\""
